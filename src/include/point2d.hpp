@@ -3,23 +3,25 @@
 
 class Point2D {
     private:
-        float _x, _y, _z;
+        double _x, _y, _z;
 
     public:
         Point2D();
-        Point2D(float x, float y, float z);
+        Point2D(double x, double y, double z);
 
-        float GetX() const { return _x; };
-        float GetY() const { return _y; };
-        float GetZ() const { return _z; };
+        double GetX() const { return _x; };
+        double GetY() const { return _y; };
+        double GetZ() const { return _z; };
 
-        inline void SetX(float x) { _x = x; }
-        inline void SetY(float y) { _x = y; }
-        inline void SetZ(float z) { _x = z; }
+        inline void SetX(double x) { _x = x; }
+        inline void SetY(double y) { _y = y; }
+        inline void SetZ(double z) { _z = z; }
 
         Point2D operator+(const Point2D inp);
         Point2D operator-(const Point2D inp);
         Point2D operator*(const Point2D inp);
+
+        double Distance(const Point2D& other) const;
 };
 
 #endif 
